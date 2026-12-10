@@ -1,5 +1,7 @@
 # Elora VPN Manager Pannel
 
+> **This repository has moved.** The panel now lives in the [`panel/`](https://github.com/eloravpn/EloraVPNManager/tree/main/panel) folder of [eloravpn/EloraVPNManager](https://github.com/eloravpn/EloraVPNManager), with its full history. Releases ship inside the backend release (`elora-vpn-backend.zip`). This repository is archived and read-only.
+
 A pannel based on MUI for [Elora VPN Manager](https://github.com/eloravpn/EloraVPNManager/ 'Elora VPN Manager')
 
 ## Screen Shots
